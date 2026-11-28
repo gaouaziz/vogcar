@@ -26,3 +26,6 @@ logs
 # SQLite database files
 *.db
 *.sqlite
+
+# Temporary generated images
+public/temp-images/

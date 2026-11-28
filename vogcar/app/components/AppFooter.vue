@@ -51,6 +51,15 @@
 
             <li>
               <NuxtLink
+                to="/location-voiture-marrakech"
+                class="transition hover:text-[#48d5c7]"
+              >
+                Location voiture Marrakech
+              </NuxtLink>
+            </li>
+
+            <li>
+              <NuxtLink
                 to="/location-voiture-aeroport-casablanca"
                 class="transition hover:text-[#48d5c7]"
               >
