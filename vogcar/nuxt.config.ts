@@ -127,6 +127,18 @@ export default defineNuxtConfig({
               caption: 'Louez votre voiture à Casablanca et explorez la ville en toute liberté : Mosquée Hassan II, Habous et Aïn Diab. Réservez votre véhicule chez VOG CAR !'
             }
           ]
+        },
+        {
+          loc: '/location-voiture-marrakech',
+          changefreq: 'weekly',
+          priority: 0.9,
+          images: [
+            {
+              loc: `${process.env.NUXT_PUBLIC_MEDIA_URL}/images/location-voiture-marrakech.png`,
+              title: 'Location Voiture Marrakech | VOG CAR',
+              caption: 'Location de voiture à Marrakech : citadines, SUV et utilitaires disponibles. Livraison aéroport Menara RAK.'
+            }
+          ]
         }
       ]
     }
@@ -164,7 +176,8 @@ export default defineNuxtConfig({
     '/contact': { prerender: true },
     '/citroen-ami': { prerender: true },
     '/renault-express': { prerender: true },
-    '/fiat-scudo': { prerender: true }
+    '/fiat-scudo': { prerender: true },
+    '/location-voiture-marrakech': { prerender: true }
   },
 
   compatibilityDate: '2026-06-30',
