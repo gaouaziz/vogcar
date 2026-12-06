@@ -50,7 +50,7 @@
             </a>
 
             <a
-              :href="`https://wa.me/${config.public.whatsappNumber}`"
+              :href="whatsappUrl"
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center justify-center rounded-xl border border-white/60 px-7 py-4 font-bold text-white transition hover:bg-white hover:text-[#003f3b]"
@@ -62,9 +62,9 @@
           <div
             class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm font-medium text-white/90"
           >
-            <span>✓ Livraison à l’aéroport</span>
-            <span>✓ Chauffeur disponible</span>
-            <span>✓ Réservation personnalisée</span>
+            <span>✓ Dès 200 DH/jour</span>
+            <span>✓ Livraison Terminal 1 &amp; 2</span>
+            <span>✓ Caution espèces ou chèque</span>
           </div>
         </div>
       </div>
@@ -408,39 +408,109 @@
       </div>
     </section>
 
-    <!-- Local SEO content -->
+    <!-- Terminal Pickup & Required Documents -->
     <section class="px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
-      <div class="mx-auto max-w-4xl">
+      <div class="mx-auto grid max-w-6xl gap-8 lg:grid-cols-2">
+        <div class="rounded-3xl border border-gray-200 bg-[#f7faf9] p-8">
+          <p
+            class="text-sm font-bold uppercase tracking-[0.18em] text-[#008f83]"
+          >
+            Terminal 1 &amp; Terminal 2 (CMN)
+          </p>
+          <h2 class="mt-2 text-2xl font-bold sm:text-3xl">
+            Où récupérer votre voiture à l’aéroport de Casablanca ?
+          </h2>
+          <p class="mt-4 leading-7 text-gray-600">
+            La remise du véhicule s’effectue directement à l’aéroport international
+            Mohammed V (Terminal 1 ou Terminal 2 selon votre vol). Communiquez-nous
+            votre numéro de vol : nous suivons votre arrivée et vous accueillons
+            dès la sortie, même en cas de retard.
+          </p>
+          <p class="mt-4 leading-7 text-gray-600">
+            L’aéroport est situé à environ 30 km du centre-ville de Casablanca
+            (35 à 45 minutes par l’autoroute A7), vous permettant de rejoindre
+            rapidement Casablanca, Rabat, El Jadida ou Marrakech.
+          </p>
+        </div>
+
+        <div class="rounded-3xl border border-gray-200 bg-white p-8 shadow-sm">
+          <p
+            class="text-sm font-bold uppercase tracking-[0.18em] text-[#008f83]"
+          >
+            Conditions simples · Dès 200 DH/jour
+          </p>
+          <h2 class="mt-2 text-2xl font-bold sm:text-3xl">
+            Documents nécessaires pour louer
+          </h2>
+          <ul class="mt-5 space-y-3 leading-7 text-gray-600">
+            <li>✓ <strong>Permis de conduire valide</strong> (ancienneté minimale de 2 ans)</li>
+            <li>✓ <strong>Carte d’identité nationale (CIN) ou passeport</strong> en cours de validité</li>
+            <li>✓ <strong>Âge minimum du conducteur :</strong> 21 ans</li>
+            <li>✓ <strong>Caution flexible :</strong> acceptée en espèces ou par chèque (sans carte de crédit obligatoire)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Local SEO & Internal Links -->
+      <div class="mx-auto mt-14 max-w-4xl">
         <h2 class="text-3xl font-bold">
           Découvrez Casablanca à votre rythme
         </h2>
 
         <div class="mt-6 space-y-4 leading-7 text-gray-600">
           <p>
-            Avec une voiture de location, vous pouvez organiser vos
-            déplacements entre l’aéroport Mohammed V, le centre-ville de
-            Casablanca, les quartiers d’affaires et les autres lieux de votre
-            séjour selon votre programme.
+            Avec une voiture de location à partir de <strong>200 DH/jour</strong>,
+            vous organisez vos déplacements entre l’aéroport Mohammed V, le
+            centre-ville de Casablanca, les quartiers d’affaires et les autres
+            villes du Maroc en toute liberté.
           </p>
 
           <p>
-            Si vous visitez la ville pour la première fois, vous pourrez
-            notamment planifier vos déplacements vers la mosquée Hassan II,
-            la Corniche ou le centre de Casablanca. Pensez à tenir compte du
-            trafic et de la durée de vos trajets.
+            Vous pouvez également découvrir nos autres solutions de mobilité :
           </p>
 
-          <p>
-            Vous recherchez une
-            <NuxtLink
-              to="/location-voiture-casablanca"
-              class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
-            >
-              location de voiture à Casablanca
-            </NuxtLink>
-            en dehors d'une arrivée à l'aéroport ? Consultez également notre
-            page dédiée à la location de voitures dans la ville.
-          </p>
+          <ul class="grid gap-2 pt-2 sm:grid-cols-2">
+            <li>
+              <NuxtLink
+                to="/location-voiture-casablanca"
+                class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
+              >
+                Location de voiture à Casablanca
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink
+                to="/location-voiture-marrakech"
+                class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
+              >
+                Location de voiture à Marrakech
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink
+                to="/renault-express"
+                class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
+              >
+                Location utilitaire Renault Express
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink
+                to="/fiat-scudo"
+                class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
+              >
+                Location utilitaire Fiat Scudo
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink
+                to="/visiter-casablanca-en-voiture"
+                class="font-semibold text-[#008f83] underline underline-offset-4 hover:text-[#00766d]"
+              >
+                Guide : visiter Casablanca en voiture
+              </NuxtLink>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -502,7 +572,7 @@
 
         <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
           <a
-            :href="`https://wa.me/${config.public.whatsappNumber}`"
+            :href="whatsappUrl"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center rounded-xl bg-white px-7 py-4 font-bold text-[#003f3b] transition hover:bg-gray-100"
@@ -524,25 +594,34 @@
 
 <script setup lang="ts">
 const config = useRuntimeConfig()
+const siteUrl = config.public.siteUrl || 'https://www.vogcar.site'
+const pageUrl = `${siteUrl}/location-voiture-aeroport-casablanca`
+const ogImageUrl = `${config.public.mediaUrl}/images/location-voiture-aeroport-casablanca.png`
+const whatsappUrl = `https://wa.me/${config.public.whatsappNumber}?text=${encodeURIComponent(
+  'Bonjour VOG CAR, je souhaite louer une voiture à l\'aéroport Mohammed V.'
+)}`
+
+const pageTitle = 'Location Voiture Aéroport Casablanca Mohammed V | VOG CAR'
+const pageDescription =
+  'Location de voiture à l’aéroport Mohammed V de Casablanca dès 200 DH/jour : livraison Terminal 1 & 2, réservation rapide sur WhatsApp 7j/7.'
 
 useSeoMeta({
-  title: 'Location Voiture Aéroport Casablanca | VOG CAR',
-  description:
-    'Location de voiture à l’aéroport de Casablanca : VOG CAR livre votre véhicule à Mohammed V et met un chauffeur à votre disposition.',
+  title: pageTitle,
+  description: pageDescription,
 
-  ogTitle: 'Location Voiture Aéroport Casablanca | VOG CAR',
-  ogDescription:
-    'Location de voiture à l’aéroport de Casablanca : VOG CAR livre votre véhicule à Mohammed V et met un chauffeur à votre disposition.',
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
   ogType: 'website',
-  ogUrl: `${config.public.siteUrl}/location-voiture-aeroport-casablanca`,
-  ogImage: `${config.public.mediaUrl}/images/location-voiture-aeroport-casablanca.png`,
-  ogImageAlt: 'VOGCAR - Location de voitures à l’aéroport de Casablanca',
+  ogUrl: pageUrl,
+  ogLocale: 'fr_MA',
+  ogImage: ogImageUrl,
+  ogImageAlt: 'VOG CAR - Location de voitures à l’aéroport Mohammed V de Casablanca',
 
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Location Voiture Aéroport Casablanca | VOG CAR',
-  twitterDescription:
-    'Location de voiture à l’aéroport de Casablanca : VOG CAR livre votre véhicule à Mohammed V et met un chauffeur à votre disposition.',
-  twitterImage: `${config.public.mediaUrl}/images/location-voiture-aeroport-casablanca.png`
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
+  twitterImage: ogImageUrl,
+  robots: 'index, follow, max-image-preview:large'
 })
 
 const faqs = [
@@ -550,32 +629,43 @@ const faqs = [
     question:
       'Puis-je récupérer ma voiture directement à l’aéroport Mohammed V ?',
     answer:
-      'Oui. VOG CAR propose la livraison du véhicule directement à l’aéroport Mohammed V de Casablanca. Contactez notre équipe pour organiser votre prise en charge.'
+      'Oui. VOG CAR propose la livraison du véhicule directement à l’aéroport Mohammed V de Casablanca (Terminal 1 ou Terminal 2). Communiquez-nous votre numéro de vol pour organiser votre prise en charge.'
   },
   {
-    question: 'Un chauffeur est-il disponible à mon arrivée ?',
+    question: 'Que se passe-t-il si mon vol est en retard ?',
     answer:
-      'Un chauffeur est disponible pour le client dans le cadre de la prise en charge organisée avec VOG CAR. Communiquez votre heure d’arrivée et les détails de votre vol lors de la réservation.'
+      'Nous suivons l’heure d’arrivée de votre vol. En cas de retard, la remise du véhicule est ajustée sans frais supplémentaires.'
   },
   {
-    question: 'Comment réserver une voiture à l’aéroport de Casablanca ?',
+    question:
+      'Quels documents et conditions faut-il pour louer à l’aéroport de Casablanca ?',
     answer:
-      'Contactez VOG CAR en indiquant vos dates, votre heure d’arrivée, les informations de votre vol si nécessaire et le type de véhicule souhaité. Notre équipe vous confirmera la disponibilité et les modalités.'
-  },
-  {
-    question: 'Quels types de véhicules puis-je louer ?',
-    answer:
-      'Vous pouvez consulter le parc automobile VOG CAR pour découvrir les catégories proposées, notamment les citadines, les SUV et les véhicules utilitaires. La disponibilité dépend des dates de location.'
+      'Un permis de conduire valide depuis au moins 2 ans, une pièce d’identité ou un passeport, être âgé d’au moins 21 ans, ainsi que la caution prévue au contrat.'
   },
   {
     question: 'Quel est le prix d’une location de voiture à l’aéroport ?',
     answer:
-      'Le prix dépend du véhicule choisi, de la durée de location et des modalités de livraison. Contactez VOG CAR pour obtenir un tarif adapté à votre demande.'
+      'Nos tarifs démarrent à partir de 200 DH/jour pour une citadine. Le prix final dépend du modèle choisi, de la durée de location et de la période. Demandez un devis rapide sur WhatsApp.'
   },
   {
-    question: 'Puis-je réserver avant mon arrivée au Maroc ?',
+    question: 'Faut-il obligatoirement une carte de crédit pour la caution ?',
     answer:
-      'Oui. Nous vous recommandons de contacter VOG CAR à l’avance afin de vérifier la disponibilité du véhicule et d’organiser sa livraison à l’aéroport Mohammed V.'
+      'Non. Chez VOG CAR, la caution peut être déposée en espèces ou par chèque selon les modalités convenues au contrat.'
+  },
+  {
+    question: 'Puis-je restituer la voiture à l’aéroport Mohammed V ?',
+    answer:
+      'Oui, vous pouvez restituer votre véhicule directement à l’aéroport Mohammed V de Casablanca ou dans notre agence à Mers Sultan selon ce qui est convenu lors de la réservation.'
+  },
+  {
+    question: 'Un chauffeur est-il disponible à mon arrivée ?',
+    answer:
+      'Oui, un chauffeur peut être mis à votre disposition dans le cadre de la prise en charge organisée avec VOG CAR. Précisez-le simplement avec vos détails de vol.'
+  },
+  {
+    question: 'Comment réserver une voiture à l’aéroport de Casablanca ?',
+    answer:
+      'Choisissez votre véhicule dans notre parc automobile, puis envoyez-nous vos dates et votre numéro de vol par WhatsApp ou via notre formulaire de contact pour confirmation rapide.'
   }
 ]
 
@@ -590,13 +680,13 @@ const bookingSteps = [
     number: '02',
     title: 'Communiquez votre arrivée',
     description:
-      'Indiquez votre date, votre heure d’arrivée et les informations utiles pour organiser la prise en charge.'
+      'Indiquez votre date, votre heure d’arrivée et votre numéro de vol pour organiser la prise en charge.'
   },
   {
     number: '03',
     title: 'Retrouvez votre véhicule',
     description:
-      'Après confirmation de votre réservation, VOG CAR organise la livraison de votre voiture à l’aéroport Mohammed V.'
+      'Après confirmation de votre réservation, VOG CAR organise la livraison de votre voiture au Terminal 1 ou 2 de l’aéroport Mohammed V.'
   }
 ]
 
@@ -604,7 +694,7 @@ useHead({
   link: [
     {
       rel: 'canonical',
-      href: `${config.public.siteUrl}/location-voiture-aeroport-casablanca`
+      href: pageUrl
     }
   ],
   script: [
@@ -612,15 +702,79 @@ useHead({
       type: 'application/ld+json',
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': faqs.map(faq => ({
-          '@type': 'Question',
-          'name': faq.question,
-          'acceptedAnswer': {
-            '@type': 'Answer',
-            'text': faq.answer
+        '@graph': [
+          {
+            '@type': 'AutoRental',
+            '@id': `${siteUrl}/#business`,
+            'name': 'VOG CAR',
+            'url': siteUrl,
+            'image': ogImageUrl,
+            'telephone': '+212691711732',
+            'email': 'contact@vogcar.site',
+            'priceRange': 'À partir de 200 DH/jour',
+            'address': {
+              '@type': 'PostalAddress',
+              'streetAddress': '15 rue Anoussour (ex Conflans), Mers Sultan 2',
+              'addressLocality': 'Casablanca',
+              'addressCountry': 'MA'
+            },
+            'openingHoursSpecification': [
+              {
+                '@type': 'OpeningHoursSpecification',
+                'dayOfWeek': [
+                  'Monday',
+                  'Tuesday',
+                  'Wednesday',
+                  'Thursday',
+                  'Friday',
+                  'Saturday',
+                  'Sunday'
+                ],
+                'opens': '09:00',
+                'closes': '20:00'
+              }
+            ],
+            'areaServed': [
+              {
+                '@type': 'Airport',
+                'name': 'Aéroport international Mohammed V',
+                'iataCode': 'CMN'
+              },
+              {
+                '@type': 'City',
+                'name': 'Casablanca'
+              }
+            ]
+          },
+          {
+            '@type': 'BreadcrumbList',
+            'itemListElement': [
+              {
+                '@type': 'ListItem',
+                'position': 1,
+                'name': 'Accueil',
+                'item': `${siteUrl}/`
+              },
+              {
+                '@type': 'ListItem',
+                'position': 2,
+                'name': 'Location voiture aéroport Casablanca',
+                'item': pageUrl
+              }
+            ]
+          },
+          {
+            '@type': 'FAQPage',
+            'mainEntity': faqs.map(faq => ({
+              '@type': 'Question',
+              'name': faq.question,
+              'acceptedAnswer': {
+                '@type': 'Answer',
+                'text': faq.answer
+              }
+            }))
           }
-        }))
+        ]
       })
     }
   ]

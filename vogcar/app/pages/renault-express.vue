@@ -1,7 +1,5 @@
 <template>
   <div class="min-h-screen bg-white">
-    <HeaderMenu />
-
     <main>
       <ExpressHero />
       <ExpressBenefits />
@@ -10,8 +8,6 @@
       <ExpressCargo />
       <ExpressFaq />
     </main>
-
-    <Footer />
   </div>
 </template>
 
