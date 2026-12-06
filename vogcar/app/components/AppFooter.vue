@@ -117,7 +117,7 @@
               <span class="text-[#48d5c7]">☎</span>
 
               <a
-                :href="`tel:${config.public.whatsappNumber}`"
+                :href="`tel:+${config.public.whatsappNumber}`"
                 class="transition hover:text-white"
               >
                 {{ config.public.textNumber }}

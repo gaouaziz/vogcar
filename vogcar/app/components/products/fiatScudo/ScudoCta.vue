@@ -45,7 +45,7 @@
           </NuxtLink>
 
           <a
-            href="tel:0691711732"
+            href="tel:+212691711732"
             class="inline-flex items-center justify-center rounded-xl border border-white/15 px-7 py-4 text-sm font-bold text-white transition hover:bg-white/10"
           >
             0691 71 17 32

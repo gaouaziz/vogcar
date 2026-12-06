@@ -282,7 +282,7 @@
 
           <!-- Phone -->
           <a
-            :href="`tel:${config.public.whatsappNumber}`"
+            :href="`tel:+${config.public.whatsappNumber}`"
             aria-label="Appeler VOG CAR"
             class="flex items-center gap-2 rounded-full bg-[#008f83] px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#00766d]"
           >
@@ -576,7 +576,7 @@
           <div class="mt-4 space-y-2 border-t border-gray-100 pt-4">
             <!-- Phone -->
             <a
-              :href="`tel:${config.public.phoneNumber}`"
+              :href="`tel:+${config.public.whatsappNumber}`"
               class="flex w-full items-center justify-center gap-3 rounded-xl bg-[#008f83] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#00766d]"
               @click="closeMenu"
             >
