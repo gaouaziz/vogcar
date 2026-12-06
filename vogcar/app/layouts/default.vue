@@ -42,4 +42,15 @@ const whatsappFloatUrl = `https://wa.me/${config.public.whatsappNumber}?text=${e
 .wa-float {
   padding-bottom: calc(12px + env(safe-area-inset-bottom));
 }
+
+@media (max-width: 480px) {
+  .wa-float {
+    padding: 14px;
+    padding-bottom: calc(14px + env(safe-area-inset-bottom));
+  }
+
+  .wa-float span {
+    display: none;
+  }
+}
 </style>
