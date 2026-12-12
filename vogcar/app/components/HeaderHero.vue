@@ -14,7 +14,7 @@
 
       <div class="max-w-3xl text-white drop-shadow-md">
         <p
-          class="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-[#48d5c7]"
+          class="mb-4 inline-block max-w-full rounded-md bg-[#003f3b] px-3 py-2 text-xs font-bold uppercase leading-relaxed tracking-[0.12em] text-white shadow-md ring-1 ring-white/20 sm:text-sm sm:tracking-[0.18em]"
         >
           Location de voitures au Maroc
         </p>
