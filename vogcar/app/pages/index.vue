@@ -8,6 +8,8 @@
 </template>
 
 <script setup lang="ts">
+import { homeFaqs } from '~/data/homeFaqs'
+
 const config = useRuntimeConfig()
 
 useHead({
@@ -19,6 +21,7 @@ useHead({
   ],
   script: [
     {
+      key: 'autorental-jsonld',
       type: 'application/ld+json',
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
@@ -75,6 +78,22 @@ useHead({
             'name': 'Aéroport Mohammed V (CMN)'
           }
         ]
+      })
+    },
+    {
+      key: 'faqpage-jsonld',
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: homeFaqs.map(faq => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer
+          }
+        }))
       })
     }
   ]
