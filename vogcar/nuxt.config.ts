@@ -1,4 +1,14 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { existsSync } from 'node:fs'
+import { resolve } from 'node:path'
+
+const localEnvPath = resolve(process.cwd(), '.env.local')
+if (existsSync(localEnvPath)) {
+  process.loadEnvFile(localEnvPath)
+}
+
+const siteUrl = process.env.SITE_URL || process.env.NUXT_PUBLIC_SITE_URL || 'http://localhost:3000'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
@@ -11,8 +21,8 @@ export default defineNuxtConfig({
   ],
 
   site: {
-    url: 'https://www.vogcar.site',
-    name: 'VOGCAR'
+    url: siteUrl,
+    name: process.env.NUXT_PUBLIC_SITE_NAME || 'Client website'
   },
 
   app: {
@@ -26,11 +36,11 @@ export default defineNuxtConfig({
   $production: {
 
     robots: {
-      sitemap: `${process.env.SITE_URL || 'https://www.vogcar.site'}/sitemap.xml`
+      sitemap: `${siteUrl}/sitemap.xml`
     },
     sitemap: {
-      siteUrl: process.env.SITE_URL || 'https://www.vogcar.site',
-      siteName: 'VOGCAR',
+      siteUrl,
+      siteName: process.env.NUXT_PUBLIC_SITE_NAME || 'Client website',
       xsl: false,
       exclude: [
         '/tv'
@@ -159,10 +169,11 @@ export default defineNuxtConfig({
       authToken: ''
     },
     public: {
-      siteUrl: '',
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || siteUrl,
       mediaUrl: '',
-      whatsappNumber: '212691711732',
-      textNumber: '0691 71 17 32'
+      siteName: process.env.NUXT_PUBLIC_SITE_NAME || 'Client website',
+      whatsappNumber: '',
+      textNumber: ''
     }
   },
 

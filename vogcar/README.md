@@ -1,64 +1,50 @@
-# Nuxt Starter Template
+# Nuxt client website starter
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
-
-Use this template to get started with [Nuxt UI](https://ui.nuxt.com) quickly.
-
-- [Live demo](https://starter-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
-
-<a href="https://starter-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
-    <img alt="Nuxt Starter Template" src="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png" width="830" height="466">
-  </picture>
-</a>
-
-> The starter template for Vue is on https://github.com/nuxt-ui-templates/starter-vue.
-
-## Quick Start
-
-```bash [Terminal]
-npm create nuxt@latest -- -t ui
-```
-
-## Deploy your own
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=starter&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fstarter&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fstarter-dark.png&demo-url=https%3A%2F%2Fstarter-template.nuxt.dev%2F&demo-title=Nuxt%20Starter%20Template&demo-description=A%20minimal%20template%20to%20get%20started%20with%20Nuxt%20UI.)
+This Nuxt 4 application is the source for the example marketing site. It currently contains Vogcar's car-rental pages and integrations; replace client-specific content before reusing it.
 
 ## Setup
 
-Make sure to install the dependencies:
+Use Node.js 22 or later and pnpm 12 or later.
 
-```bash
+```sh
 pnpm install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
+cp .env.example .env.local
 pnpm dev
 ```
 
-## Production
+The development server runs at `http://localhost:3000`.
 
-Build the application for production:
+## Environment variables
 
-```bash
-pnpm build
+Copy `.env.example` to `.env.local` and set values for the new site. `.env.local` is ignored by Git and loaded by `nuxt.config.ts`.
+
+| Variable | Purpose |
+| --- | --- |
+| `SITE_URL` | Canonical public URL used by sitemap generation. |
+| `NUXT_PUBLIC_SITE_URL` | Public canonical URL used by page metadata. |
+| `NUXT_PUBLIC_MEDIA_URL` | Base URL for images, including the `/images` directory. |
+| `NUXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp number in international digits, without `+`. |
+| `NUXT_PUBLIC_TEXT_NUMBER` | Human-readable contact number. |
+| `NUXT_ZOHO_USER`, `NUXT_ZOHO_PASS` | Zoho SMTP account used for booking email. |
+| `NUXT_TURSO_DATABASE_URL`, `NUXT_TURSO_AUTH_TOKEN` | Turso connection used in production. |
+
+Zoho and Turso are optional for local development. The app uses a local SQLite database outside production. Add production secrets through the hosting provider's environment settings.
+
+## Scripts
+
+```sh
+pnpm dev        # Start the development server
+pnpm lint       # Run ESLint
+pnpm typecheck  # Run Nuxt type checking
+pnpm build      # Build for production
+pnpm preview    # Preview the production build
 ```
 
-Locally preview production build:
+## Adapting the example site
 
-```bash
-pnpm preview
-```
+- Change the site identity, contact information, copy, images, and structured data in `app/`.
+- Change routes and sitemap entries in `nuxt.config.ts`.
+- Update the package name in `package.json` when creating a client project.
+- Review `server/api/` and `server/utils/db.js` to retain only integrations the client needs.
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
-
-## Renovate integration
-
-Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+The repository root README has the full client-project checklist.
