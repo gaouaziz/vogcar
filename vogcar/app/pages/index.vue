@@ -30,7 +30,7 @@ useHead({
         'name': 'VOG CAR',
         'alternateName': 'VOGCAR Location Voiture Casablanca',
         'url': 'https://www.vogcar.site',
-        'logo': `${config.public.mediaUrl}/images/logo-vog-car.png`,
+        'logo': `${config.public.mediaUrl}${config.public.logoPath}`,
         'image': `${config.public.mediaUrl}/images/vog-car-hero.jpg`,
         'description':
           'Agence de location de voitures à Casablanca et transfert aéroport Mohammed V. Citadines, SUV, utilitaires et transport professionnel.',

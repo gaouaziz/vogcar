@@ -23,6 +23,7 @@ Copy `.env.example` to `.env.local` and set values for the new site. `.env.local
 | `SITE_URL` | Canonical public URL used by sitemap generation. |
 | `NUXT_PUBLIC_SITE_URL` | Public canonical URL used by page metadata. |
 | `NUXT_PUBLIC_MEDIA_URL` | Base URL for images, including the `/images` directory. |
+| `NUXT_PUBLIC_LOGO_PATH` | Logo path relative to the media URL, such as `/images/logo.png`. |
 | `NUXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp number in international digits, without `+`. |
 | `NUXT_PUBLIC_TEXT_NUMBER` | Human-readable contact number. |
 | `NUXT_ZOHO_USER`, `NUXT_ZOHO_PASS` | Zoho SMTP account used for booking email. |

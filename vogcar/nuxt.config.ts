@@ -171,6 +171,7 @@ export default defineNuxtConfig({
     public: {
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || siteUrl,
       mediaUrl: '',
+      logoPath: process.env.NUXT_PUBLIC_LOGO_PATH || '/images/logo-vog-car.png',
       siteName: process.env.NUXT_PUBLIC_SITE_NAME || 'Client website',
       whatsappNumber: '',
       textNumber: ''

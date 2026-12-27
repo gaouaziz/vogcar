@@ -12,7 +12,7 @@
             class="inline-block"
           >
             <img
-              :src="`${config.public.mediaUrl}/images/logo-vog-car.png`"
+              :src="`${config.public.mediaUrl}${config.public.logoPath}`"
               alt="VOGCAR"
               class="h-16 w-auto"
             >

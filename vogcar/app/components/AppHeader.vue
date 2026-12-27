@@ -14,7 +14,7 @@
         @click="closeMenu"
       >
         <img
-          :src="`${config.public.mediaUrl}/images/logo-vog-car.png`"
+          :src="`${config.public.mediaUrl}${config.public.logoPath}`"
           alt="VOG CAR - Location de voitures"
           class="h-14 w-auto"
         >
